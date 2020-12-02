@@ -17,13 +17,13 @@ As chaves aleatórias que foram utilizadas para criptografar os dados são guard
 Segundo a LGPD, para acessá-la clique [aqui](http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709.htm).
 
 
->**"**Art. 6º As atividades de tratamento de dados pessoais deverão observar a boa-fé e os seguintes princípios:
+> **"** Art. 6º As atividades de tratamento de dados pessoais deverão observar a boa-fé e os seguintes princípios:
 
 > IV - livre acesso: garantia, aos titulares, de consulta facilitada e gratuita sobre a forma e a duração do tratamento, bem como sobre a integralidade de seus dados pessoais;
 
-> VII - segurança: utilização de medidas técnicas e administrativas aptas a proteger os dados pessoais de acessos não autorizados e de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou difusão;**"**
+> VII - segurança: utilização de medidas técnicas e administrativas aptas a proteger os dados pessoais de acessos não autorizados e de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou difusão; **"**
 
->*"*Art. 12. Os dados anonimizados não serão considerados dados pessoais para os fins desta Lei, salvo quando o processo de anonimização ao qual foram submetidos for revertido, utilizando exclusivamente meios próprios, ou quando, com esforços razoáveis, puder ser revertido.*"*
+> **"** Art. 12. Os dados anonimizados não serão considerados dados pessoais para os fins desta Lei, salvo quando o processo de anonimização ao qual foram submetidos for revertido, utilizando exclusivamente meios próprios, ou quando, com esforços razoáveis, puder ser revertido. **"**
 
 
 Segundo a LGPD o dado anonimizado é aquele que identificava uma pessoa, mas que após aplicação de técnicas de tratamento perderam a capacidade de identificar o seu titular, a LGPD não se aplica a um dado anonimizado. Porém só se considera como anonimizado se não houver como reverter a anonimização. Se houver como reverter e descobrir o titular dos dados ficará caracterizado como pseudonimização e estará sujeito à LGPD, há ressalvas dentro da lei quanto ao esforço necessário para essa reversão.
