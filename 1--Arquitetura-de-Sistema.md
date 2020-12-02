@@ -1,1 +1,30 @@
-editar
+Este projeto é um POC (Proof of Concept), consiste em um website simples compatível com a LGPD (Lei Geral de Proteção de Dados).
+É composto por dois contêineres Docker baseados na imagem oficial Postgres para criar dois bancos de dados e um contêiner para back-end baseado na imagem Python. 
+Um banco de dados para armazenar os dados pseudonimizados dos clientes e outro separado para os dados pessoais com acesso restrito. 
+As chaves aleatórias que foram utilizadas para criptografar os dados são guardadas no Secret Vault da Azure (Um segmento do Azure Key Vault) junto ao id do usuário na qual a chave criptográfica e os dados pertencem.
+
+<br>
+<br>
+<p align="center">
+<img width="920px" alt="VsCode-Python-Flask" src="https://user-images.githubusercontent.com/35631672/100824160-67d6b480-3434-11eb-8d0e-0f37fd072bec.jpg">
+</p>
+
+<br>
+<br>
+
+***
+
+Segundo a LGPD, para acessá-la clique [aqui](http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709.htm).
+
+
+>*"* Art. 5º Para os fins desta Lei, considera-se:
+
+> II - dado pessoal sensível: dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural;
+
+> III - dado anonimizado: dado relativo a titular que não possa ser identificado, considerando a utilização de meios técnicos razoáveis e disponíveis na ocasião de seu tratamento;
+
+> Art. 12. Os dados anonimizados não serão considerados dados pessoais para os fins desta Lei, salvo quando o processo de anonimização ao qual foram submetidos for revertido, utilizando exclusivamente meios próprios, ou quando, com esforços razoáveis, puder ser revertido.*"*
+
+
+Segundo a LGPD o dado anonimizado é aquele que identificava uma pessoa, mas que após aplicação de técnicas de tratamento perderam a capacidade de identificar o seu titular, a LGPD não se aplica a um dado anonimizado. Porém só se considera como anonimizado se não houver como reverter a anonimização. Se houver como reverter e descobrir o titular dos dados ficará caracterizado como pseudonimização e estará sujeito à LGPD, há ressalvas dentro da lei quanto ao esforço necessário para essa reversão.
+Com base no acima disposto vale lembrar que os dados comportamentais dos usuários do sistema e clientes, por exemplo, suas decisões de compra, suas preferências, suas formas preferidas de pagamento e outros dados captados são muito importantes para decisões de marketing, de formação de estoques, de planejamentos futuros. A importância de não perder essas informações é grande, a anonimização é a solução para a necessidade de exclusão dos dados sensíveis dos clientes, quando solicitados pelo titular, sem a perda dos dados estatísticos.
