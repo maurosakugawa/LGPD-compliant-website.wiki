@@ -23,9 +23,22 @@ Segundo a LGPD, para acessá-la clique [aqui](http://www.planalto.gov.br/ccivil_
 
 Além do postulado acima, o capítulo III, sobre os direitos do titular dispõe sobre o direito de livre acesso, de correção e da portabilidade a qualquer tempo.
 
-## Pseudonimização X Anonimização X Criptografia
+## Pseudonimização X Anonimização
 
-* Pseudonimização
+**Pseudonimização**
 
+Técnica de tratamento que disfarça um dado pessoal e o torna impossível de identificar o titular, essa técnica é reversível e permite visualizar os dados reais, tornando-se novamente um dados pessoal sensível. A utilização desse tratamento não torna esse dado a salvo da LGPD e em caso de vazamento dos dados pessoais submetidos a esse tratamento a empresa está sujeita a eventuais punições dessa lei.
+
+**Anonimização**
+
+Técnica de tratamento que disfarça um dado pessoal e o torna impossível de identificar o titular, essa técnica é aplicada de modo a ser irreversível.
 Segundo a LGPD o dado anonimizado é aquele que identificava uma pessoa, mas que após aplicação de técnicas de tratamento perderam a capacidade de identificar o seu titular, a LGPD não se aplica a um dado anonimizado. Porém só se considera como anonimizado se não houver como reverter a anonimização. Se houver como reverter e descobrir o titular dos dados ficará caracterizado como pseudonimização e estará sujeito à LGPD, há ressalvas dentro da lei quanto ao esforço necessário para essa reversão.
-Com base no acima disposto vale lembrar que os dados comportamentais dos usuários do sistema e clientes, por exemplo, suas decisões de compra, suas preferências, suas formas preferidas de pagamento e outros dados captados são muito importantes para decisões de marketing, de formação de estoques, de planejamentos futuros. A importância de não perder essas informações é grande, a anonimização é a solução para a necessidade de exclusão dos dados sensíveis dos clientes, quando solicitados pelo titular, sem a perda dos dados estatísticos.
+
+**Por que Pseudonimizar**
+
+Com base no acima disposto vale lembrar que os dados comportamentais dos usuários do sistema e clientes, por exemplo, suas decisões de compra, suas preferências, suas formas preferidas de pagamento e outros dados captados são muito importantes para decisões de marketing, de formação de estoques, de planejamentos futuros. A importância de não perder essas informações é grande, a anonimização seria mais segura para a empresa, mas com a anonimização não seria possível identificar o cliente que efetuou a compra, se ele está ou não em débito com a empresa, se ele possui ou não o direito de arrependimento da compra, se o produto possui ou não garantia.  
+
+Motivos da escolha da anonimização:
+* Com a pseudonimização é possível reverter o processo e identificar o cliente e suas condições junto à empresa, informações vitais que a empresa precisa manter. 
+* A LGPD obriga a empresa de demonstrar a pedidos do titular todos os dados mantidos a seu respeito pela empresa e proíbe a exclusão desses dados sem a prévia autorização do titular, seria impossível à empresa cumprir com essas obrigações anonimizando os dados pessoais desse titular.
+
