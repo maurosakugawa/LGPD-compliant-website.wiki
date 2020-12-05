@@ -28,6 +28,11 @@ Além do postulado acima, o capítulo III, sobre os direitos do titular dispõe 
 **Pseudonimização**
 
 Técnica de tratamento que disfarça um dado pessoal e o torna impossível de identificar o titular, essa técnica é reversível e permite visualizar os dados reais, tornando-se novamente um dados pessoal sensível. A utilização desse tratamento não torna esse dado a salvo da LGPD e em caso de vazamento dos dados pessoais submetidos a esse tratamento a empresa está sujeita a eventuais punições dessa lei.
+<br>
+<p align="center">
+<img width="720px" alt="VsCode-Python-Flask" src="https://github.com/maurosakugawa/imagens/blob/main/Pseudonimização.png">
+</p>  
+<br>
 
 **Anonimização**
 
